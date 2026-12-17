@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Joy F. Bernabe",
+        "specialization": "General Dentistry",
+        "contact": "09171234567",
+        "email": "joy@example.com",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Anna Cruz",
+        "specialization": "Orthodontics",
+        "contact": "09179876543",
+        "email": "anna@example.com",
+        "status": "active"
+    },
+    {
+        "id": 3,
+        "name": "Dr. Mark Reyes",
+        "specialization": "Pediatric Dentistry",
+        "contact": "09177654321",
+        "email": "mark@example.com",
+        "status": "active"
+    },
+    {
+        "id": 4,
+        "name": "Dr. Lisa Santos",
+        "specialization": "Cosmetic Dentistry",
+        "contact": "09171239876",
+        "email": "lisa@example.com",
+        "status": "archived"
+    }
+]

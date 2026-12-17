@@ -1,0 +1,49 @@
+[
+    {
+        "id": 1,
+        "name": "Mariel Quinez",
+        "type": "new",
+        "next_visit": "",
+        "contact": "09171234567",
+        "address": "123 Main St",
+        "archived": false,
+        "history": []
+    },
+    {
+        "id": 2,
+        "name": "James Gonzales",
+        "type": "existing",
+        "next_visit": "",
+        "contact": "09179876543",
+        "address": "456 Elm St",
+        "archived": false,
+        "history": [
+            "2024-12-15: Root canal"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Paul Parohinog",
+        "type": "active",
+        "next_visit": "",
+        "contact": "09171231234",
+        "address": "789 Oak St",
+        "archived": false,
+        "history": [
+            "2025-05-01: Braces fitted",
+            "2025-06-01: Adjustment"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Francine Murro",
+        "type": "follow",
+        "next_visit": "",
+        "contact": "09175678901",
+        "address": "321 Pine St",
+        "archived": false,
+        "history": [
+            "2025-04-10: Tooth extraction"
+        ]
+    }
+]

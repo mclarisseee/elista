@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Admin",
+        "username": "Admin",
+        "email": "Admin",
+        "password_hash": "$2y$10$Y09n\/WkERTnY5HuUbztZku9qBtTUPiScxEqfYGj1XnWPyWcSEM9xa"
+    },
+    {
+        "name": "Mariel Clarisse Miranda Quinez",
+        "username": "marielquinez0@gmail.com",
+        "email": "marielquinez0@gmail.com",
+        "password_hash": "$2y$10$WCJktiRyD0Q.dDU3mXdxHerbIZoOn23NF9p7sXNWIAuA1HfU9fiHm",
+        "id": 2
+    }
+]

@@ -1,0 +1,6 @@
+[
+    {"id":1,"name":"Teeth Cleaning","description":"Professional cleaning","price":"","category":"Preventive Care","archived":false},
+    {"id":2,"name":"Cavity Filling","description":"Restorative filling","price":"","category":"Restorative Dentistry","archived":false},
+    {"id":3,"name":"Braces Adjustment","description":"Orthodontic adjustment","price":"","category":"Orthodontics","archived":false},
+    {"id":4,"name":"Post-extraction Check","description":"Follow-up examination","price":"","category":"General Dentistry","archived":false}
+]
